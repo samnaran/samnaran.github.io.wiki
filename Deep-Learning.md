@@ -1,0 +1,1 @@
+I started learning the Coursera course Neural Networks for Deep Learning.
